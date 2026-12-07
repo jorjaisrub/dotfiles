@@ -1,0 +1,13 @@
+* {
+	bg:  #1E1E2E;
+	cur: #F5E0E6;
+	fgd: #CDD6F4;
+	cmt: #6C7086;
+	pur: #CBA6F7;
+	blu: #8AADF4;
+	ora: #FAB387;
+	pnk: #F5C2E7;
+	red: #F38BA8;
+	yel: #F9E2AF;
+	grn: #92ded3;
+}
