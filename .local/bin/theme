@@ -1,0 +1,27 @@
+#!/usr/bin/env bash
+theme="$1"
+
+if [[ "$theme" == "catppuccin-mocha" || "$theme" == "dark" || "$theme" == "mocha" ]]; then
+    echo 'include themes/catppuccin-mocha.conf' > "$HOME/.config/kitty/theme.conf"
+    echo '@import "themes/catppuccin-mocha.rasi"' > "$HOME/.config/rofi/theme.rasi"
+    echo 'vim.cmd.colorscheme("catppuccin")' > "$HOME/.config/nvim/lua/config/colorscheme.lua"
+
+elif [[ "$theme" == "catppuccin-latte" || "$theme" == "light" || "$theme" == "latte" ]]; then
+    echo 'include themes/catppuccin-latte.conf' > "$HOME/.config/kitty/theme.conf"
+    echo '@import "themes/catppuccin-latte.rasi"' > "$HOME/.config/rofi/theme.rasi"
+    echo 'vim.cmd.colorscheme("catppuccin")' > "$HOME/.config/nvim/lua/config/colorscheme.lua"
+
+elif [[ "$theme" == "catppuccin-frappe" || "$theme" == "frappe" || "$theme" == "frap" ]]; then
+    echo 'include themes/catppuccin-frappe.conf' > "$HOME/.config/kitty/theme.conf"
+    echo '@import "themes/catppuccin-frappe.rasi"' > "$HOME/.config/rofi/theme.rasi"
+    echo 'vim.cmd.colorscheme("catppuccin-frappe")' > "$HOME/.config/nvim/lua/config/colorscheme.lua"
+
+elif [[ "$theme" == "catppuccin-macchiato" || "$theme" == "macchiato" || "$theme" == "macc" ]]; then
+    echo 'include themes/catppuccin-macchiato.conf' > "$HOME/.config/kitty/theme.conf"
+    echo '@import "themes/catppuccin-macchiato.rasi"' > "$HOME/.config/rofi/theme.rasi"
+    echo 'vim.cmd.colorscheme("catppuccin-macchiato")' > "$HOME/.config/nvim/lua/config/colorscheme.lua"
+
+else
+    echo "Unknown colorscheme: $theme"
+    exit 1
+fi
